@@ -1,0 +1,427 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Nixie+One&display=swap');
+  /* font-family: "Nixie One", system-ui; */
+  /* font-family: "Cinzel", serif; */
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,li{
+    list-style: none;
+}
+
+img{
+    vertical-align: top;
+    border: 0;
+}
+
+a{
+    text-decoration: none;
+    color: #121212;
+}
+
+.clearFix::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ------------ */
+
+/* -헤더 */
+
+.header-area{
+    width: 100%;
+    height: 60px;
+    background-color: #ffffffc2;
+    /* background-color: aquamarine; */
+    position: fixed;
+    margin-top: -60px;
+}
+
+.header-area .header-box{
+    width: 1600px;
+    margin: 0 auto;
+    padding: 18px 80px;
+    /* border: 1px solid red; */
+}
+
+.header-area .header-box .logo a img{
+    width: 50px;
+    height: 21px;
+    float: left;
+}
+
+.header-area .header-box .menu-wrap{
+    width: 245px;
+    /* border: 1px solid red; */
+    float: left;
+    margin-left: 560px;
+}
+
+.header-area .header-box .menu-wrap .menu{
+    margin-right: 10px;
+    font-size: 15px;
+    transition: all 0.2s;
+    font-weight: 400;
+}
+
+.header-area .header-box .menu-wrap .menu:hover{
+    color: rgb(129, 129, 129);
+    cursor: pointer;
+}
+
+.header-area .header-box .menu-wrap .menu:last-child{
+    margin-right: 0;
+}
+
+.header-area .header-box .icon-box{
+    width: 123px;
+    height: 20px;
+    /* border: 1px solid gray; */
+    float: right;
+}
+
+.header-area .header-box .icon-box i{
+    margin-right: 10px;
+    color: #878787;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.header-area .header-box .icon-box i:last-child{
+    margin-right: 0;
+}
+
+
+
+/* ---------- */
+
+
+.main-banner{
+    width: 100%;
+    height: 1100px;
+    margin-top: 60px;
+    background: url(oth/KakaoTalk_20251128_131255402_11.jpg) no-repeat center / cover;
+    padding: 80px;
+}
+
+.main-banner .main-box{
+    width: 170px;
+    height: 47px;
+    text-align: center;
+    margin: 0 auto;
+    background-color: #222222;
+
+    transition: all 0.3s;
+
+}
+
+.main-banner .main-box p{
+    color: #fff;
+    font-family: "Nixie One", system-ui;;
+    line-height: 47px;
+    font-size: 15px;
+}
+
+.main-banner .main-box:hover{
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.main-banner .topBox{
+    margin-bottom: 830px;
+}
+
+/* ------- */
+
+.line-box{
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.line-box h3{
+    font-family: "Cinzel", serif;;
+    font-weight: 400;
+    color: #707070;
+    line-height: 1.7em;
+    font-size: 30px;
+}
+
+/* ------ */
+
+.section-area{
+    width: 1620px;
+    margin: 40px auto;
+    text-align: center;
+    /* border: 1px solid red; */
+}
+
+.section-area .sec1{
+    width: 100%;
+    /* border: 1px solid red; */
+    margin-left: 44px;
+    overflow: hidden;
+}
+
+
+
+.section-area .sec1 .txt-area{
+    width: 515px;
+    height: 705px;
+    float: left;
+    /* border: 1px solid red; */
+    margin-right: 2px;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+.section-area .sec1 .tg1{
+    background: url(oth/KakaoTalk_20251128_131255402_12.jpg) no-repeat center;
+    background-size: 120%;
+    transition: all 0.5s
+}
+
+.section-area .sec1 .tg1:hover,
+.section-area .sec1 .tg2:hover,
+.section-area .sec1 .tg3:hover{
+    background-size: 140%;
+}
+
+.section-area .sec1 .txt-area .txt-box{
+    width: 100%;
+    height: 705px;
+    background-color: rgba(225, 225, 225, 0.7);
+    position: relative;
+    text-align: center;
+    padding: 340px 25px;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.section-area .sec1 .txt-area .txt-box h3{
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    padding-bottom: 10px;
+}
+
+.section-area .sec1 .txt-area .txt-box p{
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.section-area .sec1 .txt-area .txt-box .cash{
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.section-area .sec1 .txt-area .txt-box del{
+    color: #2d2d2d;
+    font-size: 11px;
+}
+
+.section-area .sec1 .txt-area .txt-box:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+
+.section-area .sec1 .tg2{
+    background: url(oth/KakaoTalk_20251128_131255402_13.jpg) no-repeat center;
+    background-size: 120%;
+    transition: all 0.5s
+}
+
+.section-area .sec1 .tg3{
+    background: url(oth/KakaoTalk_20251128_131255402_14.jpg) no-repeat center;
+    background-size: 120%;
+    transition: all 0.5s
+}
+
+/* ------------- */
+
+.section-area .sec2{
+    width: 100%;
+    margin-left: 35px;
+    margin-top: 40px;
+    /* border: 1px solid red; */
+}
+
+.section-area .sec2 .txt-area{
+    width: 258px;
+    height: 350px;
+    float: left;
+    /* border: 1px solid red; */
+    margin-right: 2px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.section-area .sec2 .bg1{
+    background: url(oth/KakaoTalk_20251128_131255402_15.jpg) no-repeat center / cover;
+}
+
+.section-area .sec2 .txt-area .txt-box{
+    width: 100%;
+    height: 400px;
+    background-color: rgba(225, 225, 225, 0.7);
+    position: relative;
+    text-align: center;
+    padding: 130px 25px;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.section-area .sec2 .bg4 .txt-box{
+    padding: 150px 25px;
+}
+
+.section-area .sec2 .txt-area .txt-box h3{
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    padding-bottom: 10px;
+}
+
+.section-area .sec2 .txt-area .txt-box p{
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.section-area .sec2 .txt-area .txt-box .cash{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.section-area .sec2 .txt-area .txt-box del{
+    color: #2d2d2d;
+    font-size: 11px;
+}
+
+.section-area .sec2 .txt-area .txt-box:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+.section-area .sec2 .bg2{
+    background: url(oth/KakaoTalk_20251128_131255402_16.jpg) no-repeat center / cover;
+}
+
+.section-area .sec2 .bg3{
+    background: url(oth/KakaoTalk_20251128_131255402_17.jpg) no-repeat center / cover;
+}
+
+.section-area .sec2 .bg4{
+    background: url(oth/KakaoTalk_20251128_131255402_18.jpg) no-repeat center / cover;
+}
+
+.section-area .sec2 .bg5{
+    background: url(oth/KakaoTalk_20251128_131255402.jpg) no-repeat center / cover;
+}
+
+.section-area .sec2 .bg6{
+    background: url(oth/KakaoTalk_20251128_131255402_01.jpg) no-repeat center / cover;
+}
+
+/* --------- */
+
+.section-area .sec3Txt{
+    width: 100%;
+    /* border: 1px solid red; */
+    margin: 60px auto;
+}
+
+.section-area .sec3Txt p{
+    font-size: 15px;
+    color: #707070;
+    line-height: 25px;
+    font-weight: 500;
+}
+
+/* ------------ */
+
+.section-area .sec-4{
+    width: 100%;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+}
+
+.section-area .sec-4 img{
+    width: 500px;
+}
+
+.section-area .sec-4 .sec4-1,
+.section-area .sec-4 .sec4-2,
+.section-area .sec-4 .sec4-3,
+.section-area .sec-4 .sec4-4,
+.section-area .sec-4 .sec4-5,
+.section-area .sec-4 .sec4-6{
+    float: left;
+    width: 500px;
+    height: 800px;
+    margin-bottom: 80px;
+    margin-right: 30px;
+}
+
+.section-area .sec-4 .sec4-3,
+.section-area .sec-4 .sec4-6{
+    margin-right: 0;
+}
+
+
+.section-area .sec-4 .sec4-1 p{
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    margin-top: 30px;
+    color: #707070;
+    line-height: 25px;
+    font-weight: 500;
+}
+
+.section-area .sec-4 .sec4-top,
+.section-area .sec-4 .sec4-bottom{
+    margin-left: 30px;
+}
+
+/* ----------- */
+
+footer{
+    width: 100%;
+    padding: 50px 90px;
+    height: 170px;
+    border-top: 1px solid #4a4a4a;
+}
+
+footer p{
+    font-size: 12px;
+    color: #878787;
+    margin-bottom: 10px;
+}
+
+footer img{
+    width: 92px;
+    height: 16px;
+    float: left;
+    margin-right: 5px;
+    margin-top: 2px;
+}
+
+footer .right-info{
+    float: right;
+}
+
+footer .right-info p{
+    font-size: 15px;
+}
